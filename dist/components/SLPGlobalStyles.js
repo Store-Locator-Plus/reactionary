@@ -2,11 +2,26 @@ import { jsx as _jsx, Fragment as _Fragment, jsxs as _jsxs } from "react/jsx-run
 import { SLP_BRAND_PALETTE } from '../SLPBrandPalette';
 import CssBaseline from '@mui/material/CssBaseline';
 import GlobalStyles from '@mui/material/GlobalStyles';
+const previewRadiusSelect = '.wp-core-ui :where(#myslp-deploy-preview, .locator-preview) select:where(#radiusSelect)';
 /**
  * Global styles for Store Locator Plus custom components.
  * Uses Material UI CssBaseline to reset CSS.
  */
 const SLPGlobalStyles = () => (_jsxs(_Fragment, { children: [_jsx(CssBaseline, {}), _jsx(GlobalStyles, { styles: {
+                // Match WordPress select specificity so the locator theme can still style the preview.
+                [previewRadiusSelect]: {
+                    all: 'revert',
+                },
+                [`${previewRadiusSelect}:is(:hover, :focus, :active, :disabled, .disabled, :-moz-focusring)`]: {
+                    borderColor: 'revert',
+                    boxShadow: 'revert',
+                    color: 'revert',
+                    textShadow: 'revert',
+                },
+                [`${previewRadiusSelect}:is(:disabled, .disabled)`]: {
+                    background: 'revert',
+                    cursor: 'revert',
+                },
                 // Let MUI's notched outline own the border instead of WordPress's native input styles.
                 '.MuiOutlinedInput-root input.MuiOutlinedInput-input': {
                     border: 0,
