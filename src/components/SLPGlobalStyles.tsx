@@ -3,7 +3,7 @@
  * Version: 2611.10.02
  */
 import React, { useInsertionEffect } from 'react';
-import { SLP_BRAND_PALETTE } from '../SLPBrandPalette';
+import { SLP_ACTIVE_PALETTE } from '../SLPBrandPalette';
 import CssBaseline from '@mui/material/CssBaseline';
 import GlobalStyles from '@mui/material/GlobalStyles';
 import isolateWordPressAdminStyles from './isolateWordPressAdminStyles';
@@ -19,7 +19,7 @@ const SLPGlobalStyles: React.FC = () => {
         <>
             <CssBaseline />
             <GlobalStyles
-                styles={{
+                styles={(theme) => ({
                     // Let MUI's notched outline own the border instead of WordPress's native input styles.
                     '.MuiOutlinedInput-root input.MuiOutlinedInput-input': {
                         border: 0,
@@ -42,17 +42,20 @@ const SLPGlobalStyles: React.FC = () => {
                         paddingRight: 0,
                     },
                     '.MuiAccordionSummary-root': {
-                        backgroundColor: SLP_BRAND_PALETTE.blush,
+                        fontFamily: theme.typography.fontFamily,
+                        fontSize: theme.typography.pxToRem(16),
+                        fontWeight: theme.typography.fontWeightMedium,
+                        backgroundColor: SLP_ACTIVE_PALETTE.blush,
                         transition: 'background-color 0.3s ease',
                     },
                     '.MuiAccordionSummary-root.Mui-expanded': {
-                        backgroundColor: `${SLP_BRAND_PALETTE.blush} !important`,
+                        backgroundColor: `${SLP_ACTIVE_PALETTE.blush} !important`,
                     },
                     '.MuiAccordionSummary-root:not(.Mui-expanded)': {
-                        backgroundColor: `${SLP_BRAND_PALETTE.blush} !important`,
+                        backgroundColor: `${SLP_ACTIVE_PALETTE.blush} !important`,
                     },
                     '.MuiAccordionSummary-root:hover': {
-                        backgroundColor: SLP_BRAND_PALETTE.blush,
+                        backgroundColor: SLP_ACTIVE_PALETTE.blush,
                     },
                     '.MuiToolbar-root': {
                         minHeight: 'inherit',
@@ -75,7 +78,7 @@ const SLPGlobalStyles: React.FC = () => {
                     '.MuiSelect-iconOpen': {
                         transform: 'rotate(180deg)',
                     },
-                }}
+                })}
             />
         </>
     );

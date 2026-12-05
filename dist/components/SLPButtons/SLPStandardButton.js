@@ -10,15 +10,15 @@ var __rest = (this && this.__rest) || function (s, e) {
     return t;
 };
 import { jsx as _jsx } from "react/jsx-runtime";
-import { SLP_BRAND_PALETTE } from '../../SLPBrandPalette';
+import { SLP_ACTIVE_PALETTE } from '../../SLPBrandPalette';
 import Button from '@mui/material/Button';
 import Tooltip from '@mui/material/Tooltip';
 import { darken } from '@mui/material/styles';
 const secondaryContainedSx = {
     color: '#000',
-    backgroundColor: SLP_BRAND_PALETTE.gold,
+    backgroundColor: SLP_ACTIVE_PALETTE.gold,
     '&:hover': {
-        backgroundColor: darken(SLP_BRAND_PALETTE.gold, 0.2),
+        backgroundColor: darken(SLP_ACTIVE_PALETTE.gold, 0.2),
     },
 };
 /** A consistently styled contained action button for Store Locator Plus interfaces. */

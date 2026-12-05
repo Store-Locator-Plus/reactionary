@@ -3,7 +3,7 @@
  * Version: 2610.20.02
  */
 import React from 'react';
-import { SLP_BRAND_PALETTE } from '../../SLPBrandPalette';
+import { SLP_ACTIVE_PALETTE } from '../../SLPBrandPalette';
 import Button, { type ButtonProps } from '@mui/material/Button';
 import Tooltip from '@mui/material/Tooltip';
 import { darken, type SxProps, type Theme } from '@mui/material/styles';
@@ -26,9 +26,9 @@ export type SLPStandardButtonProps = Omit<
 
 const secondaryContainedSx: SystemStyleObject<Theme> = {
     color: '#000',
-    backgroundColor: SLP_BRAND_PALETTE.gold,
+    backgroundColor: SLP_ACTIVE_PALETTE.gold,
     '&:hover': {
-        backgroundColor: darken(SLP_BRAND_PALETTE.gold, 0.2),
+        backgroundColor: darken(SLP_ACTIVE_PALETTE.gold, 0.2),
     },
 };
 
