@@ -10,3 +10,30 @@ export const SLP_BRAND_PALETTE = {
     blue: '#1d3ecf',
     charcoal: '#262727',
 } as const;
+
+export const WARM_ATLAS_PALETTE = {
+    red: SLP_BRAND_PALETTE.red,
+    blush: '#f1e9dd',
+    gold: '#d6a343',
+    mint: '#dce7d1',
+    blue: SLP_BRAND_PALETTE.blue,
+    charcoal: SLP_BRAND_PALETTE.charcoal,
+};
+
+export const CITY_GRID_PALETTE = {
+    red: SLP_BRAND_PALETTE.red,
+    blush: '#e8eef8',
+    gold: '#e3a66f',
+    mint: '#d7eeeb',
+    blue: SLP_BRAND_PALETTE.blue,
+    charcoal: SLP_BRAND_PALETTE.charcoal,
+};
+
+export const SOFT_TERRAIN_PALETTE = {
+    red: SLP_BRAND_PALETTE.red,
+    blush: '#eee8f4',
+    gold: '#e4c267',
+    mint: '#e4edd9',
+    blue: SLP_BRAND_PALETTE.blue,
+    charcoal: SLP_BRAND_PALETTE.charcoal,
+};
