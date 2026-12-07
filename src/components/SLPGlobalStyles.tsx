@@ -42,7 +42,7 @@ const SLPGlobalStyles: React.FC = () => {
                         paddingRight: 0,
                     },
                     // Keep spacing when MUI clears margins on the last accordion in a wrapper.
-                    ':root .MuiPaper-root.MuiAccordion-root': {
+                    ':root .MuiPaper-root.MuiAccordion-root, :root .MuiPaper-root.MuiAccordion-root.Mui-expanded': {
                         marginBlockEnd: theme.spacing(2),
                     },
                     '.MuiAccordionSummary-root': {
