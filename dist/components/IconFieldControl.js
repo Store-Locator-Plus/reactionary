@@ -1,5 +1,5 @@
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
-import { useState } from 'react';
+import { useId, useState } from 'react';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import ButtonBase from '@mui/material/ButtonBase';
@@ -17,6 +17,7 @@ import PermMediaIcon from '@mui/icons-material/PermMedia';
 export function IconFieldControl({ disabled, error, helpText, icons = [], id, inputProps, label, name, onChange, placeholder, selectMedia, text, value, }) {
     var _a, _b, _c, _d;
     const [selectorOpen, setSelectorOpen] = useState(false);
+    const titleId = useId();
     const chooseMarker = (_a = text === null || text === void 0 ? void 0 : text.chooseMarker) !== null && _a !== void 0 ? _a : 'Choose marker';
     const close = (_b = text === null || text === void 0 ? void 0 : text.close) !== null && _b !== void 0 ? _b : 'Close';
     const mediaLibrary = (_c = text === null || text === void 0 ? void 0 : text.mediaLibrary) !== null && _c !== void 0 ? _c : 'Media Library';
@@ -26,11 +27,11 @@ export function IconFieldControl({ disabled, error, helpText, icons = [], id, in
                             ml: 0.5,
                             objectFit: 'contain',
                             width: 40,
-                        } }))] }), _jsxs(Dialog, { "aria-label": chooseMarker, fullWidth: true, maxWidth: "md", onClose: () => setSelectorOpen(false), open: selectorOpen, children: [_jsxs(DialogTitle, { component: "div", sx: {
+                        } }))] }), _jsxs(Dialog, { "aria-labelledby": titleId, fullWidth: true, maxWidth: "md", onClose: () => setSelectorOpen(false), open: selectorOpen, children: [_jsxs(DialogTitle, { component: "div", sx: {
                             display: 'flex',
                             alignItems: 'center',
                             justifyContent: 'space-between',
-                        }, children: [_jsx(Typography, { component: "h2", variant: "h6", children: chooseMarker }), _jsx(IconButton, { "aria-label": close, onClick: () => setSelectorOpen(false), title: close, children: _jsx(CloseIcon, {}) })] }), _jsx(DialogContent, { dividers: true, children: _jsx(Box, { sx: {
+                        }, children: [_jsx(Typography, { component: "h2", id: titleId, variant: "h6", children: chooseMarker }), _jsx(IconButton, { "aria-label": close, onClick: () => setSelectorOpen(false), title: close, children: _jsx(CloseIcon, {}) })] }), _jsx(DialogContent, { dividers: true, children: _jsx(Box, { sx: {
                                 display: 'grid',
                                 gap: 1,
                                 gridTemplateColumns: 'repeat(auto-fill, minmax(64px, 1fr))',
