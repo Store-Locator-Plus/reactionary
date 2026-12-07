@@ -27,7 +27,7 @@ export function IconFieldControl({ disabled, error, helpText, icons = [], id, in
                             ml: 0.5,
                             objectFit: 'contain',
                             width: 40,
-                        } }))] }), _jsxs(Dialog, { "aria-labelledby": titleId, fullWidth: true, maxWidth: "md", onClose: () => setSelectorOpen(false), open: selectorOpen, children: [_jsxs(DialogTitle, { component: "div", sx: {
+                        } }))] }), _jsxs(Dialog, { "aria-labelledby": titleId, fullWidth: true, maxWidth: "md", onClose: () => setSelectorOpen(false), open: selectorOpen, children: [_jsxs(DialogTitle, { component: "div", id: titleId + '-header', sx: {
                             display: 'flex',
                             alignItems: 'center',
                             justifyContent: 'space-between',

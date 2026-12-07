@@ -119,6 +119,7 @@ export function IconFieldControl({
             >
                 <DialogTitle
                     component="div"
+                    id={ titleId + '-header' }
                     sx={ {
                         display: 'flex',
                         alignItems: 'center',
