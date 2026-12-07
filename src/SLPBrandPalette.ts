@@ -37,3 +37,5 @@ export const SOFT_TERRAIN_PALETTE = {
     blue: SLP_BRAND_PALETTE.blue,
     charcoal: SLP_BRAND_PALETTE.charcoal,
 };
+
+export const SLP_ACTIVE_PALETTE = CITY_GRID_PALETTE;
