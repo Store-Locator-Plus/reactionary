@@ -9,4 +9,5 @@ export { default as SLPGlobalStyles } from './components/SLPGlobalStyles';
 export { SLP_TAB_SX, SLPTabsBar } from './components/SLPTabsBar';
 export { SLPStandardButton, SLPSaveButton, SLPAddButton, SLPEditButton, SLPDeleteButton, SLPFilterButton, } from './components/SLPButtons';
 export { SLPThemeProvider, slpTheme } from './components/SLPTheme';
+export { IconFieldControl } from './components/IconFieldControl';
 //# sourceMappingURL=index.js.map
