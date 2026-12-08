@@ -25,3 +25,6 @@ export type {
     SLPDeleteButtonProps,
     SLPFilterButtonProps,
 } from './components/SLPButtons';
+
+export { IconFieldControl } from './components/IconFieldControl';
+export type { IconFieldControlProps, IconFieldOption } from './components/IconFieldControl';

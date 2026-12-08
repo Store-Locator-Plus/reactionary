@@ -1,5 +1,5 @@
 import { jsx as _jsx } from "react/jsx-runtime";
-import { SLP_BRAND_PALETTE } from '../SLPBrandPalette';
+import { SLP_ACTIVE_PALETTE } from '../SLPBrandPalette';
 import { ThemeProvider, createTheme } from '@mui/material/styles';
 import { green } from '@mui/material/colors';
 /**
@@ -9,22 +9,22 @@ import { green } from '@mui/material/colors';
 const slpThemeOptions = {
     palette: {
         primary: {
-            main: SLP_BRAND_PALETTE.blue,
+            main: SLP_ACTIVE_PALETTE.blue,
         },
         secondary: {
-            main: SLP_BRAND_PALETTE.gold,
+            main: SLP_ACTIVE_PALETTE.gold,
             contrastText: '#000',
         },
         error: {
-            main: SLP_BRAND_PALETTE.red,
-            light: SLP_BRAND_PALETTE.blush,
+            main: SLP_ACTIVE_PALETTE.red,
+            light: SLP_ACTIVE_PALETTE.blush,
         },
         warning: {
-            main: SLP_BRAND_PALETTE.gold,
+            main: SLP_ACTIVE_PALETTE.gold,
         },
         success: {
             main: green[800],
-            light: SLP_BRAND_PALETTE.mint,
+            light: SLP_ACTIVE_PALETTE.mint,
         },
     },
 };

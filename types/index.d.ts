@@ -27,3 +27,6 @@ export type {
 export { SLP_BRAND_PALETTE } from './generated/SLPBrandPalette';
 export { SLPThemeProvider, slpTheme } from './generated/components/SLPTheme';
 export type { SLPThemeProviderProps } from './generated/components/SLPTheme';
+
+export { IconFieldControl } from './generated/components/IconFieldControl';
+export type { IconFieldControlProps, IconFieldOption } from './generated/components/IconFieldControl';

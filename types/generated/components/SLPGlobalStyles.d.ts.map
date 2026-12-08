@@ -1,1 +1,1 @@
-{"version":3,"file":"SLPGlobalStyles.d.ts","sourceRoot":"","sources":["../../../src/components/SLPGlobalStyles.tsx"],"names":[],"mappings":"AAAA;;;GAGG;AACH,OAAO,KAA6B,MAAM,OAAO,CAAC;AAMlD;;;GAGG;AACH,QAAA,MAAM,eAAe,EAAE,KAAK,CAAC,EAmE5B,CAAC;AAEF,eAAe,eAAe,CAAC"}
+{"version":3,"file":"SLPGlobalStyles.d.ts","sourceRoot":"","sources":["../../../src/components/SLPGlobalStyles.tsx"],"names":[],"mappings":"AAAA;;;GAGG;AACH,OAAO,KAA6B,MAAM,OAAO,CAAC;AAMlD;;;GAGG;AACH,QAAA,MAAM,eAAe,EAAE,KAAK,CAAC,EA0E5B,CAAC;AAEF,eAAe,eAAe,CAAC"}
