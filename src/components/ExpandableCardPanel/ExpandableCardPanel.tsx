@@ -50,7 +50,9 @@ function ExpandableCardPanel<T extends PanelItem = PanelItem>({
             </Card>
           ) : items.length === 0 ? (
             emptyState ?? (
-              <Typography variant="body2" color="text.secondary">No items available.</Typography>
+              <Typography variant="body2" sx={{
+                color: "text.secondary"
+              }}>No items available.</Typography>
             )
           ) : (
             <Stack spacing={spacing}>

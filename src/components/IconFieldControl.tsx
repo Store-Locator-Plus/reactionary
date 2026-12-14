@@ -74,10 +74,11 @@ export function IconFieldControl({
             />
             <Stack
                 direction="row"
-                alignItems="center"
-                flexWrap="wrap"
-                gap={ 1 }
-            >
+                sx={{
+                    alignItems: "center",
+                    flexWrap: "wrap",
+                    gap: 1
+                }}>
                 <Button
                     disabled={ disabled || ! selectMedia }
                     onClick={ () => selectMedia?.( onChange ) }
